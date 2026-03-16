@@ -1,0 +1,29 @@
+.card {
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+  padding: 1.6rem;
+  margin: 0.5rem;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.name {
+  color: var(--color-nature);
+  margin-bottom: 0.5rem;
+}
+
+.species {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.danger {
+  color: var(--color-danger);
+  font-weight: bold;
+}
+
+.safe {
+  color: var(--color-safe);
+  font-weight: bold;
+}
